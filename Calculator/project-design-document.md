@@ -1,0 +1,27 @@
+# Collatz Conjecture: Project Design Document
+
+### Dontae Butler
+Computer Engineering BS, University of California - Santa Cruz
+
+## Abstract
+
+This design document covers a popular unproved conjecture in mathematics, which explains that applying a simple function to any positive number will eventually converge to 1. Specifically, I will discuss different functions but I find the collatz conjecture problem most interesting!
+
+## function 1: `int next_collatz_number(int n);`
+
+For this function, I am just taking the next number in the squence and returning it. For instance, if `2`, the next number '`1`' should be returned. I will write this function in on by just writing return --n.
+
+
+## function 2: `int count_collatz_steps(int n);`
+
+This function is responsible for repeated computing the next Collatz number, until I reach a value of 1. It should return 0 if the input is 1. I takes 0 steps every time I converge. I can write this function recursively where the function calls it self until it reaches 1. I can use an if statement that compares itself directly as long as the condition that `n > 1` is true. 
+
+## function 3: `int maximum(int *nums, int len);`
+
+
+
+## function 4: `int sum_positive(int *nums, int len);`
+
+
+
+## function 5: `int count_negative(int * nums, int size);`
