@@ -18,7 +18,7 @@ This function is responsible for repeated computing the next Collatz number, unt
 
 ## function 3: `int maximum(int *nums, int len);`
 
-
+For this function, the focus is to write a function that takes an array of integers and the length, then returns the maximum element of that array. To write this function I will begin by initializing int max as the first element in the array `nums[0]`. Then I will use a for loop that checks the element in array is less than the length of the array, if that condition is true, it will be followed by an if statement that checks weather the current number being checked is greater than max. If it is greater than, that value will be stored in max, else the function will just return the current max. 
 
 ## function 4: `int sum_positive(int *nums, int len);`
 
