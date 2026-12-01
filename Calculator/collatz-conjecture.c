@@ -1,9 +1,12 @@
-#include "calc-functions.h"
-#include <stdio.h>
+#include "collatz-conjecture.h"
+// #include <stdio.h>
 
 int next_collatz_number(int n) {
-  UNUSED(n);
-  return 0;
+  if (n % 2 == 0) {
+    return n / 2;
+  } else {
+    return 3 * n + 1;
+  }
 }
 
 int count_collatz_steps(int n) {
