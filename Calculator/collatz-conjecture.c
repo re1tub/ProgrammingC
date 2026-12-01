@@ -10,7 +10,8 @@ int next_collatz_number(int n) {
 }
 
 int count_collatz_steps(int n) {
-  UNUSED(n);
+  if ()
+    ;
   return 0;
 }
 
